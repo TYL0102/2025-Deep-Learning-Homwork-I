@@ -1,0 +1,37 @@
+===== I. Data Preprocessing =====
+total image count: 2000
+classes: ['01_hole', '02_blackscratch_long', '03_whitescratch', '04_fold', '05_dent', '06_bulge', '07_dirt', '08_insect', '09_edge', '10_weldpoint']
+train dataset: 1600, val dataset: 400
+
+===== II. Model Designing =====
+device using: cuda
+build model complete, total parameters: 165,758,794
+
+===== III. Loss Function / Optimizer Setting =====
+loss function: CrossEntropyLoss
+optimizer: SGD with learning rate 0.001, momentum 0.9
+
+===== IV. Model Training =====
+[Epoch  1/15] | [Train] Loss: 2.3013 Acc: 11.00% | [Val] Loss: 2.3003 Acc: 13.50%
+[Epoch  2/15] | [Train] Loss: 2.2913 Acc: 22.44% | [Val] Loss: 2.2780 Acc: 39.50%
+[Epoch  3/15] | [Train] Loss: 2.2315 Acc: 26.44% | [Val] Loss: 2.1471 Acc: 26.75%
+[Epoch  4/15] | [Train] Loss: 2.0573 Acc: 26.19% | [Val] Loss: 1.9184 Acc: 44.00%
+[Epoch  5/15] | [Train] Loss: 1.7792 Acc: 53.19% | [Val] Loss: 1.6149 Acc: 59.50%
+[Epoch  6/15] | [Train] Loss: 1.4205 Acc: 75.06% | [Val] Loss: 1.2375 Acc: 80.50%
+[Epoch  7/15] | [Train] Loss: 0.9992 Acc: 85.44% | [Val] Loss: 0.8257 Acc: 86.75%
+[Epoch  8/15] | [Train] Loss: 0.6369 Acc: 90.31% | [Val] Loss: 0.5467 Acc: 93.75%
+[Epoch  9/15] | [Train] Loss: 0.4071 Acc: 94.56% | [Val] Loss: 0.3750 Acc: 95.00%
+[Epoch 10/15] | [Train] Loss: 0.2932 Acc: 95.69% | [Val] Loss: 0.2931 Acc: 95.00%
+[Epoch 11/15] | [Train] Loss: 0.2177 Acc: 96.69% | [Val] Loss: 0.2495 Acc: 95.00%
+[Epoch 12/15] | [Train] Loss: 0.1720 Acc: 97.25% | [Val] Loss: 0.2153 Acc: 95.50%
+[Epoch 13/15] | [Train] Loss: 0.1441 Acc: 97.69% | [Val] Loss: 0.1978 Acc: 96.00%
+[Epoch 14/15] | [Train] Loss: 0.1241 Acc: 97.56% | [Val] Loss: 0.1781 Acc: 96.50%
+[Epoch 15/15] | [Train] Loss: 0.1001 Acc: 98.31% | [Val] Loss: 0.1625 Acc: 96.25%
+model with best accuracy 96.50% at epoch 14 saved as: best_vgg16_model.pth
+
+===== V. Model Evaluation =====
+Accuracy  : 96.25%
+Precision : 96.28%
+Recall    : 96.13%
+F1-Score  : 96.17%
+plt graph saved as: vgg16_training_result.png

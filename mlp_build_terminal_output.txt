@@ -1,0 +1,54 @@
+> mlp_build.py
+
+===== I. Data Preprocessing =====
+total image count: 2000
+classes: ['01_hole', '02_blackscratch_long', '03_whitescratch', '04_fold', '05_dent', '06_bulge', '07_dirt', '08_insect', '09_edge', '10_weldpoint']
+train dataset: 1600, val dataset: 400
+
+===== II. Model Designing =====
+device using: cuda
+build model complete, total parameters: 100,730,762
+
+===== III. Loss Function / Optimizer Setting =====
+loss function: CrossEntropyLoss
+optimizer: SGD with learning rate 0.001
+
+===== IV. Model Training =====
+[Epoch  1/30] | [Train] Loss: 1.9323 Acc: 43.12% | [Val] Loss: 1.5940 Acc: 54.25%
+[Epoch  2/30] | [Train] Loss: 1.5539 Acc: 56.44% | [Val] Loss: 1.3418 Acc: 61.50%
+[Epoch  3/30] | [Train] Loss: 1.3879 Acc: 61.81% | [Val] Loss: 1.1854 Acc: 68.00%
+[Epoch  4/30] | [Train] Loss: 1.2848 Acc: 64.62% | [Val] Loss: 1.0771 Acc: 73.25%
+[Epoch  5/30] | [Train] Loss: 1.1689 Acc: 68.06% | [Val] Loss: 0.9753 Acc: 77.50%
+[Epoch  6/30] | [Train] Loss: 1.1147 Acc: 71.69% | [Val] Loss: 0.9251 Acc: 77.50%
+[Epoch  7/30] | [Train] Loss: 1.0437 Acc: 73.75% | [Val] Loss: 0.8549 Acc: 80.25%
+[Epoch  8/30] | [Train] Loss: 0.9904 Acc: 74.62% | [Val] Loss: 0.7954 Acc: 81.75%
+[Epoch  9/30] | [Train] Loss: 0.9492 Acc: 75.62% | [Val] Loss: 0.7561 Acc: 83.25%
+[Epoch 10/30] | [Train] Loss: 0.8924 Acc: 77.00% | [Val] Loss: 0.7159 Acc: 83.50%
+[Epoch 11/30] | [Train] Loss: 0.8554 Acc: 78.25% | [Val] Loss: 0.6750 Acc: 83.25%
+[Epoch 12/30] | [Train] Loss: 0.8320 Acc: 78.12% | [Val] Loss: 0.6456 Acc: 84.00%
+[Epoch 13/30] | [Train] Loss: 0.7967 Acc: 79.88% | [Val] Loss: 0.6237 Acc: 83.75%
+[Epoch 14/30] | [Train] Loss: 0.7804 Acc: 78.88% | [Val] Loss: 0.5868 Acc: 85.00%
+[Epoch 15/30] | [Train] Loss: 0.7719 Acc: 80.69% | [Val] Loss: 0.5679 Acc: 85.50%
+[Epoch 16/30] | [Train] Loss: 0.7111 Acc: 81.88% | [Val] Loss: 0.5560 Acc: 85.50%
+[Epoch 17/30] | [Train] Loss: 0.7035 Acc: 81.38% | [Val] Loss: 0.5340 Acc: 86.50%
+[Epoch 18/30] | [Train] Loss: 0.6813 Acc: 81.94% | [Val] Loss: 0.5191 Acc: 86.75%
+[Epoch 19/30] | [Train] Loss: 0.6566 Acc: 82.62% | [Val] Loss: 0.4964 Acc: 86.50%
+[Epoch 20/30] | [Train] Loss: 0.6242 Acc: 84.44% | [Val] Loss: 0.4764 Acc: 88.25%
+[Epoch 21/30] | [Train] Loss: 0.6289 Acc: 83.00% | [Val] Loss: 0.4688 Acc: 88.00%
+[Epoch 22/30] | [Train] Loss: 0.5923 Acc: 84.94% | [Val] Loss: 0.4538 Acc: 88.00%
+[Epoch 23/30] | [Train] Loss: 0.5986 Acc: 84.12% | [Val] Loss: 0.4450 Acc: 88.00%
+[Epoch 24/30] | [Train] Loss: 0.5819 Acc: 84.62% | [Val] Loss: 0.4340 Acc: 88.00%
+[Epoch 25/30] | [Train] Loss: 0.5698 Acc: 85.25% | [Val] Loss: 0.4301 Acc: 88.00%
+[Epoch 26/30] | [Train] Loss: 0.5602 Acc: 85.69% | [Val] Loss: 0.4147 Acc: 88.75%
+[Epoch 27/30] | [Train] Loss: 0.5548 Acc: 85.75% | [Val] Loss: 0.4118 Acc: 88.75%
+[Epoch 28/30] | [Train] Loss: 0.5437 Acc: 86.75% | [Val] Loss: 0.4055 Acc: 88.75%
+[Epoch 29/30] | [Train] Loss: 0.5198 Acc: 87.31% | [Val] Loss: 0.3928 Acc: 89.00%
+[Epoch 30/30] | [Train] Loss: 0.5131 Acc: 86.12% | [Val] Loss: 0.3880 Acc: 89.25%
+model with best accuracy 89.25% at epoch 30 saved as: best_mlp_model.pth
+
+===== V. Model Evaluation =====
+Accuracy  : 89.25%
+Precision : 89.61%
+Recall    : 89.47%
+F1-Score  : 89.36%
+plt graph saved as: mlp_training_result.png
